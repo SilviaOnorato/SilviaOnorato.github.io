@@ -17,7 +17,7 @@ In October 2026, at Hale Kanikapila in Hilo, I was also a speaker. I talked abou
 
 ## Hale Hōkū portable planetarium at the Girl Scout STEM Fest (November 2026)
 
-Inside the Hale Hōkū portable planetarium, I co-presented seven 20-minute shows for girls aged 7 and up, guiding them through the night sky and through images taken with Gemini Observatory.
+Inside the Hale Hōkū portable planetarium, I co-presented nine 20-minute shows for girls aged 5 to 14, guiding them through the night sky and through images taken with Gemini Observatory.
 
 ## Keaʻau Elementary School Career Day (October 2026)
 
